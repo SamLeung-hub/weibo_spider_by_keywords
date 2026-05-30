@@ -1,0 +1,22 @@
+# 敏感信息：cookie 文件不可提交
+cookie.txt
+
+# 采集结果
+result/*
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+.claude
+
+微博数据评论采集流程.docx

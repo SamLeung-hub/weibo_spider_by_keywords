@@ -1,0 +1,7 @@
+# 在此文件下方粘贴你的微博 Cookie 字符串（单行，去掉所有换行）
+# 获取方式：浏览器登录 weibo.com -> F12 打开开发者工具 -> Network -> 任意请求 -> Request Headers -> 复制 cookie 字段的完整值
+# 复制完成后，将本文件另存为 cookie.txt （同目录），程序会自动读取
+# 注意：cookie.txt 已加入 .gitignore，不会被提交，请勿手动分享该文件
+#
+# 示例（下方为占位示例，请替换为你自己的 cookie 值）：
+SCF=xxx; SUB=xxx; SUBP=xxx; XSRF-TOKEN=xxx; ALF=xxx; SINAGLOBAL=xxx; ULV=xxx; WBPSESS=xxx
